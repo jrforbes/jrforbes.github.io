@@ -15,79 +15,78 @@ instructor: Prof. James Richard Forbes
 course_id: mech-309-numerical-methods
 
 schedule:
-- week: 1
-  date: Sep/Jan
-  topic: Errors and Conditioning
-  description: Binary numbers, floating point arithmetic, error analysis, and conditioning.
+  - week: 1
+    date: Sep/Jan
+    topic: Errors and Conditioning
+    description: Binary numbers, floating point arithmetic, error analysis, and conditioning.
 
-- week: 2
-  date: Sep/Jan
-  topic: Linear Algebra Review
-  description: $Ax = b$ and the four fundamental subspaces.
+  - week: 2
+    date: Sep/Jan
+    topic: Linear Algebra Review
+    description: $Ax = b$ and the four fundamental subspaces.
 
-- week: 3
-  date: Sep/Jan
-  topic: Linear Systems of Equations
-  description: Conditioning, Gaussian elimination, LU decomposition, and Cholesky factorization, interpolation posed as a $Ax = b$ problem.
+  - week: 3
+    date: Sep/Jan
+    topic: Linear Systems of Equations
+    description: Conditioning, Gaussian elimination, LU decomposition, and Cholesky factorization, interpolation posed as a $Ax = b$ problem.
 
-- week: 4
-  date: Sep/Jan
-  topic: Iterative Methods
-  description: Gradient descent, steepest descent, and iterative solution methods.
+  - week: 4
+    date: Sep/Jan
+    topic: Iterative Methods
+    description: Gradient descent, steepest descent, and iterative solution methods.
 
-- week: 5
-  date: Oct/Feb
-  topic: QR Factorization
-  description: Orthogonal factorization methods and applications.
+  - week: 5
+    date: Oct/Feb
+    topic: QR Factorization
+    description: Orthogonal factorization methods and applications.
 
-- week: 6
-  date: Oct/Feb
-  topic: Eigenvalue Problems
-  description: Eigenvalues, eigenvectors, power iteration, and inverse power iteration.
+  - week: 6
+    date: Oct/Feb
+    topic: Eigenvalue Problems
+    description: Eigenvalues, eigenvectors, power iteration, and inverse power iteration.
 
-- week: 7
-  date: Oct/Feb
-  topic: Singular Value Decomposition
-  description: SVD computation and engineering applications.
+  - week: 7
+    date: Oct/Feb
+    topic: Singular Value Decomposition
+    description: SVD computation and engineering applications.
 
-- week: 8
-  date: Oct/Feb
-  topic: Linear Least Squares
-  description: Problem formulation, normal equations, and weighted least squares.
+  - week: 8
+    date: Oct/Feb
+    topic: Linear Least Squares
+    description: Problem formulation, normal equations, and weighted least squares.
 
-- week: 9
-  date: Nov/Mar
-  topic: Nonlinear Least Squares
-  description: Gauss-Newton and Levenberg-Marquardt algorithms.
+  - week: 9
+    date: Nov/Mar
+    topic: Nonlinear Least Squares
+    description: Gauss-Newton and Levenberg-Marquardt algorithms.
 
-- week: 10
-  date: Nov/Mar
-  topic: Optimization
-  description: Unconstrained and constrained optimization methods.
+  - week: 10
+    date: Nov/Mar
+    topic: Optimization
+    description: Unconstrained and constrained optimization methods.
 
-- week: 11
-  date: Nov/Mar
-  topic: Ordinary Differential Equations - Initial Value Problems
-  description: Euler and Runge-Kutta methods for initial value problems.
+  - week: 11
+    date: Nov/Mar
+    topic: Ordinary Differential Equations - Initial Value Problems
+    description: Euler and Runge-Kutta methods for initial value problems.
 
-- week: 12
-  date: Nov/Mar
-  topic: Ordinary Differential Equations - Boundary Value Problems
-  description: Shooting methods and finite difference methods.
-  materials:
+  - week: 12
+    date: Nov/Mar
+    topic: Ordinary Differential Equations - Boundary Value Problems
+    description: Shooting methods and finite difference methods.
+    materials:
       - name: Finite Difference Methods for ODEs
         url: /assets/pdf/mech309/15c_BVP_2026_08_15.pdf
 
-- week: 13
-  date: Dec/Apr
-  topic: Partial Differential Equations
-  description: Finite difference methods.
-  materials:
+  - week: 13
+    date: Dec/Apr
+    topic: Partial Differential Equations
+    description: Finite difference methods.
+    materials:
       - name: Review of PDEs
         url: /assets/pdf/mech309/16a_PDE_intro_2026_08_15.pdf
       - name: Finite Difference Methods for PDEs
         url: /assets/pdf/mech309/16b_PDE_FD_2026_08_15.pdf
-
 ---
 
 <!--
@@ -112,7 +111,6 @@ Topics include:
 - Optimization
 - Ordinary differential equations (IVPs and BVPs)
 - Partial differential equations
-
 
 ### Prerequisite and Corequisite Courses
 
@@ -162,7 +160,6 @@ There is no required textbook. However, lectures are based on the following refe
 - S. Boyd and L. Vandenberghe, _Introduction to Applied Linear Algebra_. Cambridge, UK: Cambridge University Press, 2018. Available [here](https://web.stanford.edu/~boyd/vmls/).
 - J. Solomon, _Numerical Algorithms: Methods for Computer Vision, Machine Learning and Graphics_. Boca Raton, FL: CRC Press, 2015.
 - T. Sauer, _Numerical Analysis_, 3rd ed. Boston, MA: Pearson, 2018.
-
 
 ### Additional Resources
 

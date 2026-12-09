@@ -115,7 +115,7 @@ cv:
           - IEEE Robotics and Automation Society
         date: 2025-05-22
         awarder: IEEE Robotics and Automation Society
-        summary: With Zi Cong Guo and Prof. Timothy Barfoot won the Best Paper Award for the paper entitled _Marginalizing and Conditioning Gaussians onto Linear Approximations of Smooth Manifolds with Applications in Robotics_. 
+        summary: With Zi Cong Guo and Prof. Timothy Barfoot won the Best Paper Award for the paper entitled _Marginalizing and Conditioning Gaussians onto Linear Approximations of Smooth Manifolds with Applications in Robotics_.
 
       - title: Samuel and Ida Fromson Outstanding Teaching Award in Engineering
         authors:
@@ -152,7 +152,6 @@ cv:
         awarder: University of Toronto Institute for Aerospace Studies
         summary: Awarded to the most outstanding PhD graduate of UTIAS.
 
-
     Certificates:
       - name: Licensed Professional Engineer
         date: 2017-07-21
@@ -171,23 +170,22 @@ cv:
       - label: Mitacs
         details: Accelerate.
       - label: IVADO
-        details: Fundemental Research program. 
-      - label: CIFAR 
+        details: Fundemental Research program.
+      - label: CIFAR
         details: AI Catalyst.
       - label: Canadian Foundation for Innovation
         details: John R. Evans Leaders Fund (JELF) and Leaders Opportunity Fund.
       - label: Research Contract with National Research Council of Canada
-        details: Contract. 
+        details: Contract.
       - label: Canadian Space Agency
         details: Flights and Fieldwork for the Advancement of Science and Technology
-    
+
     Editorial Duties:
       - label: International Journal of Robotics Reserach (IJRR)
         details: Associate Editor (2023 - 2024), Senior Editor (2024 - Present).
       - label: International Conference on Intelligent Robots and Systems (IROS)
         details: Associate Editor (2023 - 2025).
       - label: Conference on Decision and Control
-        details: Associate Editor (2013 - Present). 
+        details: Associate Editor (2013 - Present).
       - label: American Control Conference
-        details: Associate Editor (2013 - Present). 
-      
+        details: Associate Editor (2013 - Present).

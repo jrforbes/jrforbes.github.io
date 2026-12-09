@@ -15,75 +15,74 @@ instructor: Prof. James Richard Forbes
 course_id: mech-642-advanced-dynamics
 
 schedule:
-- week: 1
-  date: Sep/Jan
-  topic: Kinematics I
-  description: Physical vectors, reference frames, and direction cosine matrices (DCMs).
+  - week: 1
+    date: Sep/Jan
+    topic: Kinematics I
+    description: Physical vectors, reference frames, and direction cosine matrices (DCMs).
 
-- week: 2
-  date: Sep/Jan
-  topic: Kinematics II
-  description: The Transport Theorem.
+  - week: 2
+    date: Sep/Jan
+    topic: Kinematics II
+    description: The Transport Theorem.
 
-- week: 3
-  date: Sep/Jan
-  topic: Attitude Representations
-  description: Axis-angle parameters, Euler angles, and quaternions.
+  - week: 3
+    date: Sep/Jan
+    topic: Attitude Representations
+    description: Axis-angle parameters, Euler angles, and quaternions.
 
-- week: 4
-  date: Sep/Jan
-  topic: Angular Velocity Kinematics
-  description: Poisson's equation. 
+  - week: 4
+    date: Sep/Jan
+    topic: Angular Velocity Kinematics
+    description: Poisson's equation.
 
-- week: 5
-  date: Oct/Feb
-  topic: Newtonian Dynamics
-  description: Single-particle and multi-particle system dynamics.
+  - week: 5
+    date: Oct/Feb
+    topic: Newtonian Dynamics
+    description: Single-particle and multi-particle system dynamics.
 
-- week: 6
-  date: Oct/Feb
-  topic: Rigid-Body Dynamics
-  description: Newtonian-Eulerian formulation of rigid-body motion.
+  - week: 6
+    date: Oct/Feb
+    topic: Rigid-Body Dynamics
+    description: Newtonian-Eulerian formulation of rigid-body motion.
 
-- week: 7
-  date: Oct/Feb
-  topic: System Energy
-  description: Kinetic energy, potential energy, and energy methods.
+  - week: 7
+    date: Oct/Feb
+    topic: System Energy
+    description: Kinetic energy, potential energy, and energy methods.
 
-- week: 8
-  date: Oct/Feb
-  topic: Constraints and Virtual Work
-  description: Holonomic and nonholonomic constraints, virtual work, and D'Alembert's principle.
+  - week: 8
+    date: Oct/Feb
+    topic: Constraints and Virtual Work
+    description: Holonomic and nonholonomic constraints, virtual work, and D'Alembert's principle.
 
-- week: 9
-  date: Nov/Mar
-  topic: Lagrangian Dynamics
-  description: Lagrangian formulation for particle and rigid-body systems.
+  - week: 9
+    date: Nov/Mar
+    topic: Lagrangian Dynamics
+    description: Lagrangian formulation for particle and rigid-body systems.
 
-- week: 10
-  date: Nov/Mar
-  topic: Constrained Dynamics
-  description: Lagrange multipliers and the null-space method.
+  - week: 10
+    date: Nov/Mar
+    topic: Constrained Dynamics
+    description: Lagrange multipliers and the null-space method.
 
-- week: 11
-  date: Nov/Mar
-  topic: Calculus of Variations
-  description: The brachistochrone problem and variational calculus.
-  materials:
+  - week: 11
+    date: Nov/Mar
+    topic: Calculus of Variations
+    description: The brachistochrone problem and variational calculus.
+    materials:
       - name: Calculus of Variations
         url: /assets/pdf/mech642/11a_calc_var_2026_08_15.pdf
 
-- week: 12
-  date: Nov/Mar
-  topic: Hamilton's Principle
-  description: Hamilton's principle, Hamilton's extended principle, and discretization methods.
+  - week: 12
+    date: Nov/Mar
+    topic: Hamilton's Principle
+    description: Hamilton's principle, Hamilton's extended principle, and discretization methods.
 
-- week: 13
-  date: Dec/Apr
-  topic: Stability Theory
-  description: Lyapunov stability, LaSalle's invariant set theorem, and applications.
+  - week: 13
+    date: Dec/Apr
+    topic: Stability Theory
+    description: Lyapunov stability, LaSalle's invariant set theorem, and applications.
 ---
-
 
 ### Course Overview
 

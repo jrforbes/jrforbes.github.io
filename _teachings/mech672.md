@@ -15,80 +15,79 @@ instructor: Prof. James Richard Forbes
 course_id: mech-672-navigation-and-control
 
 schedule:
-- week: 1
-  date: Sep/Jan
-  topic: Linear Algebra Review
-  description: Linear systems of equations, least squares, and matrix decompositions.
+  - week: 1
+    date: Sep/Jan
+    topic: Linear Algebra Review
+    description: Linear systems of equations, least squares, and matrix decompositions.
 
-- week: 2
-  date: Sep/Jan
-  topic: Probability Theory Review
-  description: Probability density functions, marginalization, conditioning, and Bayes rule.
-  materials:
+  - week: 2
+    date: Sep/Jan
+    topic: Probability Theory Review
+    description: Probability density functions, marginalization, conditioning, and Bayes rule.
+    materials:
       - name: Marginalization, Conditioning, Bayes Rule
         url: /assets/pdf/mech672/04_marg_cond_2026_08_15.pdf
       - name: Derivation of Bayes Rule
         url: /assets/pdf/mech672/05_bayes_opt_2026_08_15.pdf
 
-- week: 3
-  date: Sep/Jan
-  topic: Linear Systems
-  description: Linear state-space models, controllability, observability, and linearization.
+  - week: 3
+    date: Sep/Jan
+    topic: Linear Systems
+    description: Linear state-space models, controllability, observability, and linearization.
 
-- week: 4
-  date: Sep/Jan
-  topic: Stochastic Processes
-  description: White-noise driven systems, uncertainty propagation, and Allan variance analysis.
+  - week: 4
+    date: Sep/Jan
+    topic: Stochastic Processes
+    description: White-noise driven systems, uncertainty propagation, and Allan variance analysis.
 
-- week: 5
-  date: Oct/Feb
-  topic: Kinematics and Dynamics
-  description: Kinematic and dynamic models for rigid-body motion in three dimensions.
+  - week: 5
+    date: Oct/Feb
+    topic: Kinematics and Dynamics
+    description: Kinematic and dynamic models for rigid-body motion in three dimensions.
 
-- week: 6
-  date: Oct/Feb
-  topic: Matrix Lie Groups
-  description: SO(2), SE(2), SO(3), SE(3), and uncertainty representations on Lie groups.
+  - week: 6
+    date: Oct/Feb
+    topic: Matrix Lie Groups
+    description: SO(2), SE(2), SO(3), SE(3), and uncertainty representations on Lie groups.
 
-- week: 7
-  date: Oct/Feb
-  topic: The Kalman Filter
-  description: Derivation of the Kalman filter and applications to navigation.
+  - week: 7
+    date: Oct/Feb
+    topic: The Kalman Filter
+    description: Derivation of the Kalman filter and applications to navigation.
 
-- week: 8
-  date: Oct/Feb
-  topic: Extended Kalman Filters
-  description: EKF-based navigation, multiplicative EKF, invariant EKF, and matrix Lie group EKF formulations.
-  materials:
+  - week: 8
+    date: Oct/Feb
+    topic: Extended Kalman Filters
+    description: EKF-based navigation, multiplicative EKF, invariant EKF, and matrix Lie group EKF formulations.
+    materials:
       - name: Invariant EKF (InEKF) Formulation
         url: /assets/pdf/mech672/16_InEKF_2026_08_15.pdf
 
-- week: 9
-  date: Nov/Mar
-  topic: The Bayes Filter
-  description: Bayes filter derivation, Kalman filtering as a special case, and sigma-point approximations.
+  - week: 9
+    date: Nov/Mar
+    topic: The Bayes Filter
+    description: Bayes filter derivation, Kalman filtering as a special case, and sigma-point approximations.
 
-- week: 10
-  date: Nov/Mar
-  topic: Batch State Estimation
-  description: MAP estimation, solving the MAP problem via Gauss-Newton optimization, the sliding window filter.
+  - week: 10
+    date: Nov/Mar
+    topic: Batch State Estimation
+    description: MAP estimation, solving the MAP problem via Gauss-Newton optimization, the sliding window filter.
 
-- week: 11
-  date: Nov/Mar
-  topic: Smoothing
-  description: Cholesky smoother and RTS smoothing.
+  - week: 11
+    date: Nov/Mar
+    topic: Smoothing
+    description: Cholesky smoother and RTS smoothing.
 
-- week: 12
-  date: Nov/Mar
-  topic: Nonlinear Stability Theory
-  description: Equilibrium points, Lyapunov stability, LaSalle's invariant set theorem, and Barbalat's lemma.
+  - week: 12
+    date: Nov/Mar
+    topic: Nonlinear Stability Theory
+    description: Equilibrium points, Lyapunov stability, LaSalle's invariant set theorem, and Barbalat's lemma.
 
-- week: 13
-  date: Dec/Apr
-  topic: Nonlinear Control
-  description: Nonlinear control design for robotic and aerospace systems.
+  - week: 13
+    date: Dec/Apr
+    topic: Nonlinear Control
+    description: Nonlinear control design for robotic and aerospace systems.
 ---
-
 
 ### Course Overview
 
@@ -119,7 +118,6 @@ Students are expected to be comfortable with:
 - Linear algebra
 - Probability theory
 - Numerical methods
-
 
 ### Python Resources
 
@@ -157,7 +155,6 @@ State Estimation/Navigation:
 - S. Särkkä and L. Svensson, _Bayesian Filtering and Smoothing_, 2nd ed. Cambridge, UK: Cambridge University Press, 2023.
 - A. J. Haug, _Bayesian Estimation and Tracking: A Practical Guide_. Hoboken, NJ: John Wiley & Sons, Inc., 2012.
 
-
 Nonlinear Control:
 
 - H. Marquez, _Nonlinear Control Systems_. Hoboken, NJ: John Wiley & Sons, Inc., 2003.
@@ -169,10 +166,8 @@ Kinematics and Dynamics:
 - A. H. J. de Ruiter, C. J. Damaren, and J. R. Forbes, _Spacecraft Dynamics and Control: An Introduction_. West Sussex, UK: John Wiley & Sons, Ltd., 2013.
 - P. C. Hughes, _Spacecraft Attitude Dynamics_, 2nd ed. Mineola, NY: Dover, 2004.
 
-
 ### Additional Resources
 
 - D. Simon, _Optimal State Estimation_. Hoboken, NJ: John Wiley & Sons, Inc., 2006.
 - J. L. Crassidis and J. L. Junkins, _Optimal Estimation of Dynamic Systems_, 2nd ed. Boca Raton, FL: CRC Press, 2012.
 - R. F. Stengel, _Optimal Control and Estimation_. New York, NY: Dover, 1994.
-

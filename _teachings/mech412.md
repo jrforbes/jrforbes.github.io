@@ -84,7 +84,6 @@ schedule:
     date: Dec/Apr
     topic: Robust Control
     description: Model uncertainty and robust control methods.
-
 ---
 
 ### Course Overview
@@ -100,7 +99,6 @@ Topics include:
 - Feedback control
 - PID, lead, and lag compensator design
 - Loop shaping and robustness
-
 
 ### Prerequisite and Corequisite Courses
 
@@ -143,17 +141,15 @@ By the end of the course, students will be able to:
 - Apply mathematics, simulation, and engineering tools to solve control problems.
 - Use modern computational tools to support engineering decision making.
 
-
 ### Textbooks
 
 There is no required textbook. However, lectures are based on the following references.
 
-- L. Qiu and K. Zhou, *Introduction to Feedback Control*. Upper Saddle River, NJ: Prentice-Hall, Inc., 2010.
-- L. Guzzella, *Analysis and Synthesis of Single-Input Single-Output Control Systems*, 4th ed. ETH Zurich: vdf Hochschulverlag AG, 2019.
-- P. Seiler and J. Theis, *An Introduction to Classical Control and Loopshaping*. Ann Arbor, MI: University of Michigan, 2022.
-- W. J. Palm, *System Dynamics*, 3rd ed. Toronto, ON: McGraw Hill, 2013.
-- K. A. Seeler, *System Dynamics*. New York, NY: Springer, 2014.
-
+- L. Qiu and K. Zhou, _Introduction to Feedback Control_. Upper Saddle River, NJ: Prentice-Hall, Inc., 2010.
+- L. Guzzella, _Analysis and Synthesis of Single-Input Single-Output Control Systems_, 4th ed. ETH Zurich: vdf Hochschulverlag AG, 2019.
+- P. Seiler and J. Theis, _An Introduction to Classical Control and Loopshaping_. Ann Arbor, MI: University of Michigan, 2022.
+- W. J. Palm, _System Dynamics_, 3rd ed. Toronto, ON: McGraw Hill, 2013.
+- K. A. Seeler, _System Dynamics_. New York, NY: Springer, 2014.
 
 ### Additional Resources
 
