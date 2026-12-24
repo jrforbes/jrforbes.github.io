@@ -1,4 +1,20 @@
 
+@ARTICLE{paper_Moalemi_CDC2026,
+  AUTHOR =       "Sepehr Moalemi* and James Richard Forbes",
+  TITLE =        "{A Passivity-Based Analysis of First-Order Momentum-Based Methods}",
+  JOURNAL =      "Conference on Decision and Control, Honolulu, HI, December 15-18",
+  YEAR =         {2026},
+  volume =       {},
+  number =       {},
+  pages =        {},
+  month =        "",
+  note =         {},
+  abstract =     {This paper presents a discrete-time passivity-based analysis of first-order momentum-based methods for a class of functions whose gradient has lower and upper sector bounds of 0 and L, respectively. Through a loop transformation, it is shown that momentum-based methods can be represented as a passive controller in negative feedback with an output strictly passive (OSP) system. The weak passivity theorem is then used to derive explicit hyperparameter conditions under which the shifted gradient asymptotically vanishes. Under an additional assumption that requires the existence of a unique stationary point and excludes arbitrarily small gradients far from that point, convergence of the iterates to the global minimizer is established.},
+  keywords =     {},
+  source =       {},
+  preview =      {cdc_passive_momentum.png},
+  arxiv =        {2608.05492},
+}
 
 @ARTICLE{paper_Guo_IROS2026,
   AUTHOR =       "Zi Cong Guo* and James Richard Forbes and Timothy Barfoot",
@@ -13,6 +29,7 @@
   abstract =     {We present the Koopman-Inspired Learned Observations Extended Kalman Filter (KILO-EKF), which combines a standard EKF prediction step with a correction step based on a Koopman-inspired measurement model learned from data. By lifting measurements into a feature space where they are linear in the state, KILO-EKF enables flexible modeling of complex or poorly calibrated sensors while retaining the structure and efficiency of recursive filtering. The resulting linear-Gaussian measurement model is learned in closed form from ground truth training data, without iterative optimization or reliance on an explicit parametric sensor model. At inference, KILO-EKF performs a standard EKF update using Jacobians obtained via the learned lifting. We validate the approach on a real-world quadrotor localization task using an IMU, ultra-wideband (UWB) sensors, and a downward-facing laser. We compare against multiple EKF baselines with varying levels of sensor calibration. KILO-EKF achieves better accuracy and consistency compared to data-calibrated baselines, and significantly outperforms EKFs that rely on imperfect geometric models, while maintaining real-time inference and fast training. These results demonstrate the effectiveness of Koopman-inspired measurement learning as a scalable alternative to traditional model-based calibration.},
   keywords =     {},
   source =       {},
+  preview =      {paper_Guo_IROS2026.png},
   arxiv =        {2601.12463},
 }
 
